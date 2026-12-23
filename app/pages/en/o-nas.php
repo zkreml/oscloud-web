@@ -22,6 +22,14 @@ return [
 
     'blocks' => [
         [
+            'type'  => 'sponsors',
+            'title' => 'Partners and supporters',
+            'text'  => ['Thank you to everyone who shares the road to an open and fair internet with us.'],
+            'items' => [
+                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
+            ],
+        ],
+        [
             'type'   => 'facts',
             'title'  => 'Association details',
             'groups' => [
@@ -76,16 +84,7 @@ return [
             ],
         ],
         [
-            'type'  => 'sponsors',
-            'title' => 'Partners and supporters',
-            'text'  => ['Thank you to everyone who shares the road to an open and fair internet with us.'],
-            'items' => [
-                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
-            ],
-        ],
-        [
             'type'       => 'closing',
-            'bg'         => 'ice',
             'heading'    => 'Want to support us?',
             'paragraphs' => ['The server costs about 8,500 CZK a month. Every donation helps, but **it is not a condition**. The services are for everyone.'],
             'buttons'    => [['Support OSCloud', url('pricing') . '#podpora'], ['Join us', url('join')]],

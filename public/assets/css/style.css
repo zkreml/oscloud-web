@@ -2953,7 +2953,9 @@ a { color: var(--os-blue); }
 
 /* --- Partneři a podporovatelé (loga) --------------------------------------- */
 
-.sponsors { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 48px; margin: 0; padding: 0; list-style: none; }
-.sponsors a { display: block; padding: 12px; border-radius: var(--radius-sm); opacity: .85; transition: opacity .2s, transform .2s; }
-.sponsors a:hover, .sponsors a:focus-visible { opacity: 1; transform: translateY(-2px); }
-.sponsors img { display: block; width: auto; height: 64px; max-width: 100%; }
+.sponsors { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 24px; margin: 0; padding: 0; list-style: none; }
+.sponsors li { display: flex; }
+.sponsors a { display: flex; align-items: center; justify-content: center; padding: 28px 44px; border: 2px solid var(--os-border); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); transition: transform .2s, border-color .2s; }
+.sponsors a:hover, .sponsors a:focus-visible { transform: translateY(-3px); border-color: var(--os-blue); }
+.sponsors img { display: block; width: auto; height: 110px; max-width: 100%; }
+@media (max-width: 600px) { .sponsors a { padding: 20px 28px; } .sponsors img { height: 84px; } }

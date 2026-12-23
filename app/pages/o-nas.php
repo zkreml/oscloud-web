@@ -22,6 +22,14 @@ return [
 
     'blocks' => [
         [
+            'type'  => 'sponsors',
+            'title' => 'Partneři a podporovatelé',
+            'text'  => ['Děkujeme těm, kdo s námi sdílejí cestu k otevřenému a férovému internetu.'],
+            'items' => [
+                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
+            ],
+        ],
+        [
             'type'   => 'facts',
             'title'  => 'Údaje o spolku',
             'groups' => [
@@ -76,16 +84,7 @@ return [
             ],
         ],
         [
-            'type'  => 'sponsors',
-            'title' => 'Partneři a podporovatelé',
-            'text'  => ['Děkujeme těm, kdo s námi sdílejí cestu k otevřenému a férovému internetu.'],
-            'items' => [
-                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
-            ],
-        ],
-        [
             'type'       => 'closing',
-            'bg'         => 'ice',
             'heading'    => 'Chceš nás podpořit?',
             'paragraphs' => ['Server stojí asi 8 500 Kč měsíčně. Každý dar pomůže, ale **není to podmínka**. Služby jsou pro všechny.'],
             'buttons'    => [['Podpořit OSCloud', url('pricing') . '#podpora'], ['Chci se připojit', url('join')]],

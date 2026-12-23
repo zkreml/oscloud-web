@@ -76,6 +76,14 @@ return [
             ],
         ],
         [
+            'type'  => 'sponsors',
+            'title' => 'Partneři a podporovatelé',
+            'text'  => ['Děkujeme těm, kdo s námi sdílejí cestu k otevřenému a férovému internetu.'],
+            'items' => [
+                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
+            ],
+        ],
+        [
             'type'       => 'closing',
             'bg'         => 'ice',
             'heading'    => 'Chceš nás podpořit?',

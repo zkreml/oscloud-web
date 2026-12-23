@@ -2950,3 +2950,10 @@ a { color: var(--os-blue); }
     .price-box .compare--prices .price-link span { display: none; }
 }
 .main-nav ul a, .main-nav__login { white-space: nowrap; }
+
+/* --- Partneři a podporovatelé (loga) --------------------------------------- */
+
+.sponsors { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 48px; margin: 0; padding: 0; list-style: none; }
+.sponsors a { display: block; padding: 12px; border-radius: var(--radius-sm); opacity: .85; transition: opacity .2s, transform .2s; }
+.sponsors a:hover, .sponsors a:focus-visible { opacity: 1; transform: translateY(-2px); }
+.sponsors img { display: block; width: auto; height: 64px; max-width: 100%; }

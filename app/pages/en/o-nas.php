@@ -76,6 +76,14 @@ return [
             ],
         ],
         [
+            'type'  => 'sponsors',
+            'title' => 'Partners and supporters',
+            'text'  => ['Thank you to everyone who shares the road to an open and fair internet with us.'],
+            'items' => [
+                ['name' => 'Pibbo.pro', 'url' => 'https://pibbo.pro', 'img' => 'img/sponzori/pibbo.svg', 'w' => 218, 'h' => 100],
+            ],
+        ],
+        [
             'type'       => 'closing',
             'bg'         => 'ice',
             'heading'    => 'Want to support us?',
